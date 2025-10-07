@@ -1,0 +1,120 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+body {
+	background-color: #000000;
+}
+header {
+	margin: 15px;
+}
+main {
+	font-family: "inter";
+	display: flex;
+	flex-direction: row;
+	margin: 15px;
+	gap: 15%;
+	justify-content: space-around;
+}
+.GA {
+	display: flex;
+	flex-direction: column;
+}
+.Search {
+	text-decoration: none;
+	background-color: #212121;
+	border-radius: 999px;
+	display: flex;
+	width: max-content;
+	padding: 12px;
+}
+input {
+	background-color: #212121;
+	border: none;
+}
+.home {
+	display: flex;
+	flex-direction: row;
+	color: white;
+	padding: 5px;
+	gap: 5px;
+}
+.For {
+	color: #ff3b5c;
+}
+.log {
+	background-color: #ff3b5c;
+	border-radius: 8px;
+	width: auto;
+}
+a {
+	display: flex;
+	justify-content: center;
+	text-decoration: none;
+	color: #ffff;
+}
+.PA {
+	color: #7e7e7e;
+}
+.MI {
+	display: flex;
+	flex-direction: row;
+	gap: 15px;
+}
+.tikTok {
+	border-radius: 8px;
+	background-color: #56565633;
+}
+video {
+	margin-top: 25%;
+}
+.desc {
+	padding-top: 30%;
+	display: flex;
+	flex-direction: column;
+	justify-content: end;
+	color: white;
+}
+.LIKE {
+	display: flex;
+	flex-direction: column;
+	justify-content: end;
+	gap: 10px;
+}
+.PP {
+	border-radius: 9999px;
+	width: 50px;
+	height: 50px;
+}
+.DR {
+	display: flex;
+	flex-direction: column;
+	justify-content: right;
+}
+.app {
+	display: flex;
+	flex-direction: row;
+}
+.DoubleCircle {
+	display: flex;
+	flex-direction: row;
+	color: #ffff;
+	margin: 5px;
+	padding: 5px;
+	background-color: #212121;
+	border-radius: 999px;
+}
+.Phone {
+	display: flex;
+	flex-direction: row;
+	color: #ffff;
+	padding: 5px;
+	margin: 5px;
+	background-color: #212121;
+	border-radius: 999px;
+}
+.Chevron {
+	display: flex;
+	flex-direction: column;
+	justify-content: right;
+	align-items: flex-end;
+	margin-top: 50%;
+    gap: 15px;
+}
